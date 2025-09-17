@@ -1,5 +1,3 @@
-# LLM_prefix_trimmer
-
 # Prompt Compliance Analysis
 
 This document reports our analysis of **how well LLMs adhered to the task prompt** during DRES evaluations. In particular, we focused on whether models introduced **prefixes or formatting artifacts** that were not requested.
